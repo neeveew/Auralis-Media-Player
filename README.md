@@ -26,6 +26,14 @@ Narrow Now Playing to keep just the track, cover and playback controls in view.
 
 <a href="https://raw.githubusercontent.com/neeveew/Auralis-Media-Player/main/screenshots/compact.png"><img src="screenshots/compact.png" width="460" alt="Compact Now Playing window with the track name above the album cover and the timeline, playback and volume controls below."></a>
 
+### Music visualizers
+
+In Compact Mode, right-click the playback area and choose **Visualizer → Browse presets**. Use the arrows in the upper right to switch effects while the music plays, or double-click the visualizer to go full screen.
+
+<a href="https://raw.githubusercontent.com/neeveew/Auralis-Media-Player/main/screenshots/visualizer-swirls.png"><img src="screenshots/visualizer-swirls.png" width="760" alt="Red and silver swirls fill Auralis Media Player while music plays, with the seek bar and playback controls visible below."></a>
+
+<a href="https://raw.githubusercontent.com/neeveew/Auralis-Media-Player/main/screenshots/visualizer-tunnel.png"><img src="screenshots/visualizer-tunnel.png" width="760" alt="Teal panels recede into a lit tunnel while music plays in Auralis Media Player. Preset arrows are visible in the upper right."></a>
+
 ## Installation
 
 1. Open the latest release and download the `Setup-x64.exe` file. Check its SHA-256 against the value in the release notes before running it.
