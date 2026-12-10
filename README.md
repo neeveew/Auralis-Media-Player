@@ -30,6 +30,6 @@ Narrow Now Playing to keep just the track, cover and playback controls in view.
 
 1. Open the latest release and download the `Setup-x64.exe` file. Check its SHA-256 against the value in the release notes before running it.
 2. Run Setup on Windows 10 or 11 (x64). Installation requires administrator permission. After setup, the player runs as a standard user.
-3. Open a media file with Auralis or launch the app and choose **Add Music Folder**. Playback depends on the codecs installed in Windows.
+3. Open a media file with Auralis or launch the app and choose **Add Music Folder**. For common formats such as MP3 and MP4, Auralis tries Windows Media Foundation first and can fall back to the bundled libVLC engine. The installer includes support for formats such as MKV, WebM, AVI and WavPack.
 
 This repository contains documentation and screenshots. Download the installer from [Releases](https://github.com/neeveew/Auralis-Media-Player/releases/latest). Licenses and notices for bundled components are in the installed `ThirdParty` folder.
