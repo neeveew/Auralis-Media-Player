@@ -30,6 +30,8 @@ Narrow Now Playing to keep just the track, cover and playback controls in view.
 
 In Compact Mode, right-click the playback area and choose **Visualizer → Browse presets**. Use the arrows in the upper right to switch effects while the music plays, or double-click the visualizer to go full screen.
 
+Choose **Visualizer → Effects intensity** to adjust how strongly bass, mid and high frequencies move the picture. To adjust the sound during playback, open **Enhancements → Graphic Equaliser** for ten frequency bands.
+
 <a href="https://raw.githubusercontent.com/neeveew/Auralis-Media-Player/main/screenshots/visualizer-swirls.png"><img src="screenshots/visualizer-swirls.png" width="760" alt="Red and silver swirls fill Auralis Media Player while music plays, with the seek bar and playback controls visible below."></a>
 
 <a href="https://raw.githubusercontent.com/neeveew/Auralis-Media-Player/main/screenshots/visualizer-tunnel.png"><img src="screenshots/visualizer-tunnel.png" width="760" alt="Teal panels recede into a lit tunnel while music plays in Auralis Media Player. Preset arrows are visible in the upper right."></a>
