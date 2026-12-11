@@ -28,7 +28,7 @@ Narrow Now Playing to keep just the track, cover and playback controls in view.
 
 ### Music visualizers
 
-In Compact Mode, right-click the playback area and choose **Visualizer → Browse presets**. Use the arrows in the upper right to switch effects while the music plays, or double-click the visualizer to go full screen.
+In Compact Mode, right-click the playback area and choose **Visualizer → Browse presets**. Use the arrows in the upper right to switch effects while the music plays, or double-click the visualizer to go full screen. Move the mouse over a MilkDrop preset to bring back the playback controls, effect arrows, seek bar and track title in either view.
 
 Choose **Visualizer → Effects intensity** to adjust how strongly bass, mid and high frequencies move the picture. To adjust the sound during playback, open **Enhancements → Graphic Equaliser** for ten frequency bands.
 
