@@ -1,8 +1,8 @@
 # Auralis Media Player
 
-Play local music and video on Windows. Open a single file in Now Playing, or add music folders to browse your library by track or cover. Auralis works on its own and can connect to AI Arena.
+Auralis Media Player is a standalone Windows app for playing local music and video. Open a single file in Now Playing, or add music folders to browse your library by track or cover.
 
-**[Get the latest Windows x64 installer](https://github.com/neeveew/Auralis-Media-Player/releases/latest)** · [Installation](#installation) · [All releases](https://github.com/neeveew/Auralis-Media-Player/releases) · [AI Arena downloads](https://aiarena.me/downloads/#auralis)
+**[Get the latest Windows x64 installer](https://github.com/neeveew/Auralis-Media-Player/releases/latest)** · [Installation](#installation) · [All releases](https://github.com/neeveew/Auralis-Media-Player/releases) · [Auralis download page](https://aiarena.me/downloads/#auralis)
 
 ## Screenshots
 
